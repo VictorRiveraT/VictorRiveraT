@@ -85,16 +85,10 @@
 
 </div>
 
----
-
-### ✦ Activity
+<br />
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VictorRiveraT&bg_color=0d1410&color=a7f3d0&line=34d399&point=86efac&area=true&area_color=10b981&hide_border=true" alt="GitHub Activity Graph" />
-
-<br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:34d399,50:047857,100:0c120f&height=100&section=footer" alt="Footer Wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:34d399,50:047857,100:0c120f&height=95&section=footer" alt="Footer Wave" />
 
 </div>
