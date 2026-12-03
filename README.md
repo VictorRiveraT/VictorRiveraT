@@ -86,12 +86,13 @@
 
 ---
 
-### ✦ Recognitions
+### ✦ Recognitions & Programs
 
-| Year | Distinction | Event |
+| Year | Distinction | Event / Program |
 | :--- | :--- | :--- |
-| **2026** | **Silver Medal** | 19th Korea International Women's Invention Competition (KIWIE · Overseas) |
-| **2025** | **Third Place** | "Runayay Cayetano" Prototype Competition (UPCH) |
+| **2026** | **Selected Participant** | Huawei Seeds for the Future (Certificate of Completion · Huawei Perú) |
+| **2026** | **Silver Prize** | Korea International Women's Invention Exposition (KIWIE · South Korea) |
+| **2025** | **Second Place** | III "Runayay Cayetano" Prototype Competition (UPCH) |
 
 ---
 
