@@ -21,6 +21,9 @@
   <a href="mailto:victor.rivera@upch.pe">
     <img src="https://img.shields.io/badge/Email-victor.rivera%40upch.pe-6EE7B7?style=for-the-badge&logo=gmail&logoColor=6EE7B7&labelColor=131d17" alt="Email" />
   </a>
+  <a href="https://open.spotify.com/playlist/37i9dQZF1EprTSGa9haarp?si=26f4a1dbe64c4cd2">
+    <img src="https://img.shields.io/badge/Spotify-Playlist-1DB954?style=for-the-badge&logo=spotify&logoColor=6EE7B7&labelColor=131d17" alt="Spotify Playlist" />
+  </a>
 </p>
 
 </div>
