@@ -34,7 +34,7 @@
 
 - **Research** — Former Research Assistant at the **Bioinformatics Lab (LID – UPCH, 2024–2025)**.
 - **Roadmap** — Preparing for **AWS Developer / Solutions Architect** & **TOGAF®**, growing toward **Solutions & Enterprise Architecture**.
-- **Community & Languages** — AI for Education volunteer workshop (UPCH) · **Spanish** (Native) · **English** (C2) · **Portuguese** (C1).
+- **Community & Languages** — AI for Education volunteer workshop (UPCH) · **Spanish** (Native) · **English** (C2).
 
 ---
 
