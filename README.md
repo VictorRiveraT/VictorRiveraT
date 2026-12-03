@@ -13,13 +13,13 @@
 <!-- Primary Links -->
 <p>
   <a href="https://victorriverat.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-victorriverat.github.io-10B981?style=for-the-badge&logo=vercel&logoColor=0a1410&labelColor=131d17" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-victorriverat.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=6EE7B7&labelColor=131d17" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/victor-rivera-torres-826889357">
-    <img src="https://img.shields.io/badge/LinkedIn-Victor%20Rivera-34D399?style=for-the-badge&logo=linkedin&logoColor=0a1410&labelColor=131d17" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Victor%20Rivera-34D399?style=for-the-badge&logo=linkedin&logoColor=6EE7B7&labelColor=131d17" alt="LinkedIn" />
   </a>
   <a href="mailto:victor.rivera@upch.pe">
-    <img src="https://img.shields.io/badge/Email-victor.rivera%40upch.pe-6EE7B7?style=for-the-badge&logo=gmail&logoColor=0a1410&labelColor=131d17" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-victor.rivera%40upch.pe-6EE7B7?style=for-the-badge&logo=gmail&logoColor=6EE7B7&labelColor=131d17" alt="Email" />
   </a>
 </p>
 
@@ -27,13 +27,11 @@
 
 ---
 
-### ✦ About Me
+### ✦ Focus & Background
 
-- 🎓 **8th-semester Informatics Engineering student** at **Universidad Peruana Cayetano Heredia (UPCH)** & B.A. in **Economics and Finance** (UTEL).
-- 🔬 Former **Research Assistant** at the **Bioinformatics Laboratory (LID – UPCH)**.
-- 🧠 Passionate about implementing **Machine Learning & Deep Learning models from scratch** and architecting **distributed microservices systems**.
-- 🗺️ On track toward **Cloud & Solutions Architecture** (*AWS Developer / Solutions Architect & TOGAF*).
-- 🌍 Languages: **Spanish** (Native) · **English** (C2) · **Portuguese** (C1).
+- 🔬 **Research**: Former Research Assistant at the **Bioinformatics Lab (LID – UPCH, 2024–2025)**.
+- 🗺️ **Roadmap**: Preparing for **AWS Developer / Solutions Architect** & **TOGAF®**, growing toward **Solutions & Enterprise Architecture**.
+- 🤝 **Impact & Languages**: AI for Education volunteer workshop (UPCH) · **Spanish** (Native) · **English** (C2) · **Portuguese** (C1).
 
 ---
 
